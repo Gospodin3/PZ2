@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Мій Додаток</string>
+    <string name="btn_send">Надіслати</string>
+    <string name="hint_name">Введіть ім\'я</string>
+    <string name="hint_surname">Введіть прізвище</string>
+</resources>
